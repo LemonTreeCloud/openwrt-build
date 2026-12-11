@@ -18,7 +18,7 @@ env:
   DIY_P2_SH: immortalwrt-25.12/diy-part2.sh
   R2_BUCKET: openwrt-firmware
   R2_PATH: firmware/immortalwrt-25.12
-  TZ: Asia/Shanghai
+  TZ: Asia/Singapore
 
 jobs:
   build:
@@ -147,7 +147,7 @@ jobs:
     
         for f in immortalwrt-*.img.gz; do
           [ -e "$f" ] || continue
-          mv "$f" "${f/immortalwrt/immortalwrt-$DATE}"
+          mv "$f" "${f/immortalwrt/immortalwrt-stable-$DATE}"
         done
     
         echo "FIRMWARE=$PWD" >> $GITHUB_ENV

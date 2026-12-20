@@ -13,7 +13,7 @@ env:
   REPO_BRANCH: openwrt-25.12
   FILES: immortalwrt-25.12/files
   FEEDS_CONF: immortalwrt-25.12/feeds.conf.default
-  CONFIG_FILE: immortalwrt-25.12/.config
+  CONFIG_FILE: immortalwrt-25.12/config.bak
   DIY_P1_SH: immortalwrt-25.12/diy-part1.sh
   DIY_P2_SH: immortalwrt-25.12/diy-part2.sh
   R2_BUCKET: openwrt-firmware

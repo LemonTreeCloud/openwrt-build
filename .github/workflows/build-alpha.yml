@@ -13,7 +13,7 @@ env:
   REPO_BRANCH: master
   FILES: immortalwrt-main/files
   FEEDS_CONF: immortalwrt-main/feeds.conf.default
-  CONFIG_FILE: immortalwrt-main/.config
+  CONFIG_FILE: immortalwrt-main/config.bak
   DIY_P1_SH: immortalwrt-main/diy-part1.sh
   DIY_P2_SH: immortalwrt-main/diy-part2.sh
   R2_BUCKET: openwrt-firmware

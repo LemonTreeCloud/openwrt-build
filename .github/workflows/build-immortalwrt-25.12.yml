@@ -17,7 +17,7 @@ env:
   DIY_P1_SH: immortalwrt-25.12/diy-part1.sh
   DIY_P2_SH: immortalwrt-25.12/diy-part2.sh
   R2_BUCKET: openwrt-firmware
-  R2_PATH: firmware/immortalwrt-25.12
+  R2_PATH: firmware/immortalwrt-stable
   TZ: Asia/Singapore
 
 jobs:

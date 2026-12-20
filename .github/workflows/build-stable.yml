@@ -2,7 +2,7 @@
 # Description: Build OpenWrt using GitHub Actions
 #
 
-name: build-immortalwrt-25.12
+name: build-immortalwrt-stable
 
 on:
   repository_dispatch:

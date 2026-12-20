@@ -2,7 +2,7 @@
 # Description: Build OpenWrt using GitHub Actions
 #
 
-name: build-immortalwrt-main
+name: build-immortalwrt-alpha
 
 on:
   repository_dispatch:
@@ -10,7 +10,7 @@ on:
 
 env:
   REPO_URL: https://github.com/immortalwrt/immortalwrt
-  REPO_BRANCH: main
+  REPO_BRANCH: master
   FILES: immortalwrt-main/files
   FEEDS_CONF: immortalwrt-main/feeds.conf.default
   CONFIG_FILE: immortalwrt-main/.config
